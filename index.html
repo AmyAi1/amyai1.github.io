@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Amy Ai · Computer Science & Fencing</title>
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="headline.css" />
+    <script src="headline.js" defer></script>
     <script src="script.js" defer></script>
   </head>
   <body id="top">
@@ -34,7 +36,7 @@
         <div class="scene" aria-hidden="true"><img alt="" src="assets/images/landscape.png" /></div>
         <div class="intro">
           <h1>
-            Hi, I’m <em>Amy Ai.</em><img class="pixel star" src="assets/icons/stars.png" alt="" />
+            <span id="greeting">Hi, I’m <em>Amy Ai.</em></span><img class="pixel star" src="assets/icons/stars.png" alt="" />
           </h1>
           <p>Computer science at Cornell<br />Division I fencer · Team Canada</p>
           <div class="links">
@@ -64,8 +66,7 @@
             from Canada. I like building tools that help people make decisions, from comparing
             options to figuring out where their money goes.
           </p>
-        </div>
-        <aside>
+          <aside>
           <div class="label">Inventory</div>
           <div class="actions">
             <a class="slot" href="#projects" aria-label="Projects"
@@ -82,6 +83,8 @@
             /></a>
           </div>
         </aside>
+        </div>
+        <div id="badge"></div>
       </article>
       <article id="projects">
         <h2><img class="pixel" src="assets/icons/laptop.png" alt="" />Projects</h2>

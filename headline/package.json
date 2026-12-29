@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"build":"esbuild main.jsx --loader:.png=dataurl --loader:.jpg=dataurl --bundle --jsx=automatic --minify --outfile=../headline.js && node offline.mjs"},"dependencies":{"esbuild":"^0.28.2","gsap":"^3.15.1","ogl":"^1.0.11","react":"^18.3.1","react-dom":"^18.3.1","three":"^0.188.0"}}

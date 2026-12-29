@@ -134,6 +134,10 @@ document.querySelectorAll(".gallery").forEach((gallery) => {
     index = (i + slides.length) % slides.length;
     slides.forEach((photo, n) => {
       photo.setAttribute("aria-hidden", n !== index);
+      if (gallery.closest("#hobbies")) {
+        const offset = (n - index + slides.length) % slides.length;
+        photo.dataset.position = offset === 1 ? "right" : offset === slides.length - 1 ? "left" : "";
+      }
       dots[n].setAttribute("aria-current", n === index);
     });
     inside(".controls output").textContent =

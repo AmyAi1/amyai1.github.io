@@ -813,3 +813,50 @@ article.enter h2 .pixel {
 #film video {
   aspect-ratio: 1920/1090;
 }
+
+/* Keep adjacent travel photos visible even without WebGL. */
+#hobbies .photos {
+  background: transparent;
+  aspect-ratio: 1.6;
+}
+#hobbies .photos img {
+  inset: 5% auto auto 50%;
+  width: auto;
+  max-width: 69%;
+  height: 88%;
+  object-fit: cover;
+  border-radius: 12px;
+  transform: translateX(-50%);
+}
+#hobbies .photos img[data-position="left"],
+#hobbies .photos img[data-position="right"] {
+  opacity: 1;
+  width: 36%;
+  top: 2%;
+}
+#hobbies .photos img[data-position="left"] {
+  transform: translateX(-202%) skewY(12deg);
+}
+#hobbies .photos img[data-position="right"] {
+  transform: translateX(102%) skewY(-12deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  #hobbies .photos img { transition: none; }
+}
+
+#about { align-items: center; padding-top: 0; padding-bottom: 0; }
+#about > div:first-child { padding: 44px 0; }
+#about aside { margin-top: 28px; }
+#badge { height: clamp(396px, 37vw, 485px); position: relative; min-width: 0; }
+#badge .lanyard-canvas { filter: drop-shadow(3px 7px 5px #192d2226); }
+#badge .badge-flat { position: absolute; top: 22%; height: 67%; left: 50%; transform: translateX(-50%) rotate(4deg); border-radius: 12px; box-shadow: 0 7px 20px #192d2233; }
+#badge::before { content: ""; position: absolute; left: calc(50% - 10px); width: 20px; height: 24%; background: #365840; }
+#badge:has(canvas)::before, #badge:has(canvas) .badge-flat { display: none; }
+@media (max-width:760px) {
+  #about > div:first-child { padding-bottom: 20px; }
+  #badge { height: 370px; }
+}
+body { overflow-x: clip; }
+#badge .lanyard { overflow: visible; pointer-events: none; }
+#badge .lanyard-canvas { position: absolute; }
+#badge .lanyard:focus-visible { outline: 2px solid var(--green); }
