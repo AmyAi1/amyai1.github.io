@@ -1,297 +1,263 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Amy Ai · Computer Science & Fencing</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="headline.css" />
-    <script src="headline.js" defer></script>
-    <script src="script.js" defer></script>
-  </head>
-  <body id="top">
-    <div class="topbar">
-      <header>
-        <a href="#top" class="brand">Amy Ai</a>
-        <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
-        <nav id="nav">
-          <a href="#about">About me</a><a href="#projects">Projects</a><a href="#fencing">Fencing</a
-          ><a href="#experience">Experience</a><a href="#hobbies">Hobbies</a>
-        </nav>
-        <button id="theme" aria-label="Switch to night">
-          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M13 2H8v2H5v3H3v3H2v5h2v3h3v2h3v2h6v-2h3v-2h2v-4h-2v2h-6v-2h-3v-3H8V6h2V4h3z"
-            /></svg
-          ><svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
-            <path
-              d="M11 0h2v4h-2zM11 20h2v4h-2zM0 11h4v2H0zM20 11h4v2h-4zM9 6h6v2h3v8h-3v2H9v-2H6V8h3zM3 3h3v3H3zM18 3h3v3h-3zM3 18h3v3H3zM18 18h3v3h-3z"
-            />
-          </svg>
-        </button>
-      </header>
-    </div>
-    <main>
-      <div class="hero">
-        <div class="scene" aria-hidden="true"><img alt="" src="assets/images/landscape.png" /></div>
-        <div class="intro">
-          <h1>
-            <span id="greeting">Hi, I’m <em>Amy Ai.</em></span><img class="pixel star" src="assets/icons/stars.png" alt="" />
-          </h1>
-          <p>Computer science at Cornell<br />Division I fencer · Team Canada</p>
-          <div class="links">
-            <a href="https://github.com/AmyAi1"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.3 1.9 1.3 1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6a4.7 4.7 0 0 1 1.2-3.2 4.5 4.5 0 0 1 .1-3.2s1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.2 3 .1 3.2a4.7 4.7 0 0 1 1.2 3.2c0 4.7-2.8 5.7-5.5 6 .5.4.9 1.2.9 2.4v3c0 .3.2.7.8.6A12 12 0 0 0 12 .5"
-                /></svg
-              >GitHub</a
-            >
-            <a href="https://www.linkedin.com/in/amy-ai-319a14423/"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M5 9v11h3V9zm1.5-5a1.8 1.8 0 1 0 .01 0M10 9v11h3v-6c0-3 4-3 4 0v6h3v-7c0-5-5-5-7-3V9z"
-                  fill-rule="evenodd"
-                /></svg
-              >LinkedIn</a
-            >
-          </div>
-        </div>
-      </div>
-      <article id="about">
-        <div>
-          <h2><img class="pixel" src="assets/icons/sprout.png" alt="" />About me</h2>
-          <p>
-            I’m Amy, a computer science student at Cornell (Class of 2030) and a competitive fencer
-            from Canada. I like building tools that help people make decisions, from comparing
-            options to figuring out where their money goes.
-          </p>
-          <aside>
-          <div class="label">Inventory</div>
-          <div class="actions">
-            <a class="slot" href="#projects" aria-label="Projects"
-              ><img class="pixel" src="assets/icons/laptop.png" alt=""
-            /></a>
-            <a class="slot" href="#fencing" aria-label="Fencing"
-              ><img class="pixel" src="assets/icons/sword.png" alt=""
-            /></a>
-            <a class="slot" href="#experience" aria-label="Experience"
-              ><img class="pixel" src="assets/icons/book.png" alt=""
-            /></a>
-            <a class="slot" href="#hobbies" aria-label="Hobbies"
-              ><img class="pixel" src="assets/icons/camera.png" alt=""
-            /></a>
-          </div>
-        </aside>
-        </div>
-        <div id="badge"></div>
-      </article>
-      <article id="projects">
-        <h2><img class="pixel" src="assets/icons/laptop.png" alt="" />Projects</h2>
-        <details>
-          <summary>Weigh</summary>
-          <p>
-            How much would your priorities have to change before you’d pick a different option? I
-            built Weigh in HTML, CSS, and JavaScript to let people score their choices and see how
-            changing each weight affects the result.
-          </p>
-        </details>
-        <details>
-          <summary>Personal Finance Tracker</summary>
-          <p>
-            I used AI-assisted development to build Meridian, a personal finance tracker that spots
-            patterns in spending and suggests specific ways to manage money based on those habits.
-          </p>
-          <div id="film">
-            <video
-              controls
-              playsinline
-              preload="metadata"
-              poster="assets/images/meridian.jpg"
-              src="assets/videos/meridian.mp4"
-              aria-label="Personal Finance Tracker walkthrough"
-            ></video>
-          </div>
-        </details>
-        <details>
-          <summary>The psychology of returning to sport</summary>
-          <p>
-            For a 4,000-word independent research paper, I reviewed more than 15 sports medicine
-            sources to explore how psychological factors shape an athlete’s decision to compete
-            again after an injury.
-          </p>
-        </details>
-      </article>
-      <article id="fencing">
-        <h2><img class="pixel" src="assets/icons/sword.png" alt="" />Fencing</h2>
-        <div class="fence-layout">
-          <div class="split">
-            <div>
-              <small>On the strip</small>
-              <h3>Cornell &amp; Team Canada</h3>
-              <p>
-                I fence for Cornell at the NCAA Division I level and have represented Canada at the
-                World Championships.
-              </p>
-            </div>
-            <div>
-              <small>2024–25 season</small>
-              <h3>Top 3 in Canada</h3>
-              <p>National ranking in the under-17 division.</p>
-            </div>
-          </div>
-          <section class="gallery" aria-roledescription="carousel" aria-label="Fencing photos">
-            <div class="photos" tabindex="0" aria-label="Use the arrow keys to browse photos">
-              <img
-                src="assets/images/fencing/01.jpg"
-                alt="Two Canadian fencers reach for a touch at six apiece"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="false"
-              /><img
-                src="assets/images/fencing/02.jpg"
-                alt="Amy lunges against a US fencer at the Pan American Championships"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/fencing/03.jpg"
-                alt="A low lunge against a Brazilian opponent"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/fencing/04.jpg"
-                alt="Amy extends her blade in her Team Canada uniform"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              />
-            </div>
-            <div class="controls">
-              <output aria-live="polite"></output>
-              <div class="pips"></div>
-              <button class="prevPhoto" aria-label="Previous photo">←</button
-              ><button class="nextPhoto" aria-label="Next photo">→</button>
-            </div>
-          </section>
-        </div>
-        <div class="drill">
-          <div>
-            <b>Test your fencing reflexes</b>
-            <p id="feedback" role="status">Start the drill, then tap as soon as you see “Fence!”</p>
-          </div>
-          <button class="play">Start drill</button>
-        </div>
-      </article>
-      <article id="experience">
-        <h2><img class="pixel" src="assets/icons/book.png" alt="" />Experience</h2>
-        <div class="timeline">
-          <small>2026 – present</small>
-          <div>
-            <h3>Cornell Society of Women Engineers</h3>
-            <p>
-              On the Career Development Directorship Committee, I help organize résumé reviews,
-              industry panels, and alumni networking events.
-            </p>
-          </div>
-        </div>
-        <div class="timeline">
-          <small>2023 – 2026</small>
-          <div>
-            <h3>HOSA Canada</h3>
-            <p>
-              I led weekly sports medicine and pathophysiology study sessions. Five or more of my
-              students earned top-15 finishes at national competitions.
-            </p>
-          </div>
-        </div>
-        <div class="timeline">
-          <small>2023 – 2026</small>
-          <div>
-            <h3>Vango Toronto Fencing Center</h3>
-            <p>
-              As an assistant coach, I organized practices and gave fencers individual feedback.
-            </p>
-          </div>
-        </div>
-      </article>
-      <article id="hobbies">
-        <h2><img class="pixel" src="assets/icons/camera.png" alt="" />Hobbies</h2>
-        <div class="fence-layout">
-          <div class="split">
-            <div>
-              <h3>Travelling</h3>
-              <p>
-                I like exploring new places with a camera. In Venice, I kept coming back to the
-                water, from gondolas tucked under small bridges to the lights along the Grand Canal
-                at sunset.
-              </p>
-            </div>
-            <div>
-              <h3>Art</h3>
-              <p>
-                I love playing with colour and turning a scene into a few simple shapes. The pixel
-                landscape at the top of this page is one example.
-              </p>
-            </div>
-          </div>
-          <section class="gallery" aria-roledescription="carousel" aria-label="Travel photos">
-            <div class="photos" tabindex="0" aria-label="Use the arrow keys to browse photos">
-              <img
-                src="assets/images/travel/01.jpg"
-                alt="Rialto Bridge illuminated at dusk"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="false"
-              /><img
-                src="assets/images/travel/02.jpg"
-                alt="Sunset over the Grand Canal"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/travel/03.jpg"
-                alt="Gondolas beneath a small Venetian bridge"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/travel/04.jpg"
-                alt="Mosaics and arches of St. Mark’s Basilica"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/travel/05.jpg"
-                alt="A sunlit colonnade in Venice"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/travel/06.jpg"
-                alt="Sunset over an Italian piazza"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              /><img
-                src="assets/images/travel/07.jpg"
-                alt="Turquoise lake beneath forested cliffs"
-                draggable="false"
-                loading="lazy"
-                aria-hidden="true"
-              />
-            </div>
-            <div class="controls">
-              <output aria-live="polite"></output>
-              <div class="pips"></div>
-              <button class="prevPhoto" aria-label="Previous photo">←</button
-              ><button class="nextPhoto" aria-label="Next photo">→</button>
-            </div>
-          </section>
-        </div>
-      </article>
-    </main>
-    <footer>© Amy Ai<a href="#top">Back to top ↑</a></footer>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Amy Ai — Portfolio</title>
+<link href="vendor/fonts.css" rel="stylesheet">
+<script src="vendor/tailwind.js"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{cream:'rgb(var(--cream)/<alpha-value>)',ivory:'rgb(var(--ivory)/<alpha-value>)',sand:'rgb(var(--sand)/<alpha-value>)',terra:'rgb(var(--terra)/<alpha-value>)',brown:'rgb(var(--brown)/<alpha-value>)',ink:'rgb(var(--ink)/<alpha-value>)'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['Inter','system-ui','sans-serif']},boxShadow:{soft:'0 24px 60px -24px rgb(var(--brown)/.4)'}}}}
+</script>
+<style>
+:root{--cream:250 245 237;--ivory:255 252 247;--sand:232 220 202;--terra:178 98 70;--brown:107 78 61;--ink:58 42 34;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:30 24 20;--ivory:40 32 27;--sand:62 50 42;--terra:208 128 98;--brown:196 168 148;--ink:244 236 226}}
+:root[data-theme="dark"]{--cream:30 24 20;--ivory:40 32 27;--sand:62 50 42;--terra:208 128 98;--brown:196 168 148;--ink:244 236 226}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
+body{background:rgb(var(--cream));color:rgb(var(--ink));font-family:Inter,system-ui,sans-serif;font-weight:300;overflow-x:hidden}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s}.ul:hover{background-size:100% 1px}
+::selection{background:rgb(var(--terra)/.25)}
+.projects-band.projects-band{padding-top:2rem}
+#project-row{scrollbar-width:thin;scrollbar-color:rgb(var(--terra)) rgb(var(--sand));overscroll-behavior-x:contain}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="vendor/react.production.min.js"></script>
+<script src="vendor/react-dom.production.min.js"></script>
+<script src="vendor/htm.umd.js"></script>
+<script src="vendor/framer-motion.js"></script>
+<script>
+const {useState,useEffect,useRef,useCallback}=React;const html=htm.bind(React.createElement);
+const FM=window.Motion||window.FramerMotion;const {motion,AnimatePresence,useScroll,useTransform,useSpring,MotionConfig}=FM;
+const EASE=[.22,1,.36,1];
+
+const fence=i=>"assets/images/fencing/0"+i+".jpg";
+const travel=i=>"assets/images/travel/0"+i+".jpg";
+const D={name:"Amy Ai",first:"Amy",email:"asa292@cornell.edu",
+ tag:"Computer Science · Cornell University · Team Canada",
+ intro:"I’m a freshman studying Computer Science at Cornell University, where I also fence for the Division I team. I love building tools at the intersection of technology and design that make everyday decisions easier.",
+ img:{portrait:"assets/images/amy.jpg",portrait2:fence(4),about:"assets/images/about.jpg",lead:fence(6),dashboard:"assets/images/meridian-cover.svg",project:"assets/images/weigh.svg",fence:fence(2),hobbies:travel(1)}};
+const NAV=[["/","About"],["/projects","Projects"],["/experience","Experience"],["/fencing","Fencing"],["/hobbies","Hobbies"]];
+const LEAD=[["2026 – present", "Cornell Society of Women Engineers", "On the Career Development Directorship Committee, I help organize résumé reviews, industry panels, and alumni networking events."], ["2023 – 2026", "HOSA Canada", "I led weekly sports medicine and pathophysiology study sessions. Five or more of my students earned top-15 finishes at national competitions."], ["2023 – 2026", "Vango Toronto Fencing Center", "As an assistant coach, I organized practices and gave fencers individual feedback."]];
+const HOBBIES=[["01", "Travelling", "Fencing has brought me to so many places around the world and I’m so grateful to have had the opportunity to experience different cultures. Some of my favorite destinations include Venice, Italy and Jiuzhaigou, China!"], ["02", "Art", "Art has always been a creative outlet for me. I enjoy experimenting with different mediums, from simple sketches to acrylic paint, as a form of self-expression."], ["03", "Journaling", "I picked up journaling this year and have been consistently documenting my life on paper. It’s such an underrated way of processing your emotions and appreciating the little moments that might otherwise go unnoticed."]];
+const TRAVEL=["Rialto Bridge illuminated at dusk", "Sunset over the Grand Canal", "Gondolas beneath a small Venetian bridge", "Mosaics and arches of St. Mark\u2019s Basilica", "A sunlit colonnade in Venice", "Sunset over an Italian piazza", "Turquoise lake beneath forested cliffs"].map((label,i)=>[label,"b",travel(i+1)]);
+const PROJ=[
+  {
+    name: 'Weigh', type: 'Decision tool', colors: ['#85aa52','#c0df8e'],
+    overview: 'How much would your priorities have to change before you’d pick a different option? I built Weigh in HTML, CSS, and JavaScript to let people score their choices and see how changing each weight affects the result.',
+    more: 'Scoring', detail: 'Imagine choosing between two apartments. One costs less, but the other is closer to campus. Score each apartment for price and distance, then increase the weight of distance to see when the shorter commute wins.'
+  },
+  {
+    name: 'Meridian', type: 'Personal finance tracker', colors: ['#63ac91','#9adbb9'],
+    overview: 'I used AI-assisted development to build Meridian, a personal finance tracker that spots patterns in spending and suggests specific ways to manage money based on those habits.',
+    more: 'Video demo', video: true
+  },
+  {
+    name: 'Return to Sport', type: 'Research paper', colors: ['#367053','#68a47c'],
+    overview: 'The psychology of returning to sport explores how psychological factors shape an athlete’s decision to compete again after an injury.',
+    more: 'Methods', detail: 'I reviewed more than 15 sports medicine sources for this 4,000-word independent research paper. I focused on how athletes decide whether they’re ready to compete again after an injury.'
+  }
+].map((p,i)=>({...p,n:p.name,c:p.type,b:p.overview,img:[D.img.project,"assets/images/meridian.jpg",fence(5)][i]}));
+const SEASONS=[
+ {y:"Team Canada",t:"National & international",img:fence(6),hl:[["World Championships","Represented Canada"],["Top 3 in Canada","Under-17 national ranking"],["Cornell University","NCAA Division I fencing"]]},
+ {y:"2024",t:"Pan American Championships & Canada Cup",img:fence(2),hl:[["Pan American Championships","1st place"],["Pan American Championships · Team","2nd place"],["Canada Cup","1st place"]]},
+ {y:"2023 & 2025",t:"North American Cup",img:fence(1),hl:[["North American Cup","3rd and 5th place"]]}];
+const GAL=["Tied at six","Pan American Championships","Facing Brazil","Team Canada","On the attack","On the road"].map((label,i)=>[label,"a",fence(i+1)]);
+
+const GRAD={a:"linear-gradient(160deg,#ecd8c2,#c98a6b 70%,#9c5a41)",b:"linear-gradient(160deg,#f3e6d3,#d8bfa0 60%,#a98466)",c:"linear-gradient(160deg,#dcbda4,#a8745a 60%,#6b4e3d)",d:"linear-gradient(160deg,#f7eddf,#e3cfb5 55%,#c7a888)"};
+
+/* ===== PRIMITIVES ===== */
+const R=({children,className="",d=0,y=28,x=0})=>html`<${motion.div} className=${className} initial=${{opacity:0,y,x}} whileInView=${{opacity:1,y:0,x:0}} viewport=${{once:true,margin:"0px 0px -12% 0px"}} transition=${{duration:.9,delay:d,ease:EASE}}>${children}<//>`;
+function Ph({src,position,tone="a",label,className="",sil,par=true,zoom=true,onClick}){
+ const ref=useRef(null);const {scrollYProgress}=useScroll({target:ref,offset:["start end","end start"]});
+ const y=useTransform(scrollYProgress,[0,1],par?["-7%","7%"]:["0%","0%"]);
+ return html`<div ref=${ref} role="img" aria-label=${label} onClick=${onClick} className=${"relative overflow-hidden "+className}>
+  <${motion.div} className="absolute inset-0" style=${{y,scale:par?1.16:1}} whileHover=${zoom?{scale:par?1.22:1.06}:undefined} transition=${{duration:1.2,ease:EASE}}>
+   ${src?html`<img src=${src} alt=${label} style=${{objectPosition:position}} className="w-full h-full object-cover"/>`:html`<div className="w-full h-full relative" style=${{background:GRAD[tone]}}><div className="absolute inset-0" style=${{background:"radial-gradient(circle at 28% 18%,rgba(255,255,255,.5),transparent 55%)"}}></div>
+   ${sil&&html`<svg viewBox="0 0 200 260" className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 opacity-35" fill="#6b4e3d"><circle cx="100" cy="85" r="46"/><path d="M10 260c4-70 40-100 90-100s86 30 90 100z"/></svg>`}</div>`}
+  <//>
+  ${!src&&html`<span className="absolute bottom-3 left-4 text-[10px] tracking-[.22em] uppercase text-white/85 pointer-events-none">${label}</span>`}
+ </div>`;
+}
+const Eyebrow=({children})=>html`<p className="text-[11px] tracking-[.3em] uppercase text-terra font-normal">${children}</p>`;
+const H=({children,className=""})=>html`<h2 className=${"font-serif font-medium text-[2.6rem] md:text-6xl leading-[1.02] tracking-tight "+className}>${children}</h2>`;
+const Btn=({to,href,children,solid,onClick})=>html`<${motion.a} href=${href||("#"+to)} onClick=${onClick} whileHover=${{y:-2}} whileTap=${{scale:.97}} transition=${{duration:.3}} className=${"group inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm tracking-wide cursor-pointer "+(solid?"bg-terra text-white shadow-soft hover:brightness-110":"border border-brown/40 hover:bg-sand/60")}>${children}<span className="transition-transform duration-300 group-hover:translate-x-1">→</span><//>`;
+const Band=({tone="cream",children,className=""})=>html`<section className=${"relative "+(tone==="ivory"?"bg-ivory":tone==="sand"?"bg-sand/50":"bg-cream")+" rounded-t-[2rem] md:rounded-t-[3.5rem] -mt-8 md:-mt-12 pt-20 md:pt-28 pb-20 md:pb-28 "+className}><div className="mx-auto max-w-6xl px-6">${children}</div></section>`;
+const Head=({eyebrow,title,lead})=>html`<header className="mx-auto max-w-6xl px-6 pt-20 md:pt-32 pb-24 md:pb-32"><${R}><${Eyebrow}>${eyebrow}<//><//><${R} d=${.1}><h1 className="mt-5 font-serif font-medium text-6xl md:text-8xl leading-[.95] tracking-tight max-w-4xl">${title}</h1><//><${R} d=${.2}><p className="mt-8 max-w-xl text-lg leading-relaxed text-brown">${lead}</p><//></header>`;
+
+function Timeline({items}){
+ const ref=useRef(null);const {scrollYProgress}=useScroll({target:ref,offset:["start 65%","end 55%"]});const sy=useSpring(scrollYProgress,{stiffness:90,damping:24});
+ return html`<ol ref=${ref} className="relative space-y-12 md:space-y-16">
+  <div className="absolute left-4 md:left-1/2 -translate-x-1/2 top-2 bottom-2 w-px bg-sand"></div>
+  <${motion.div} className="absolute left-4 md:left-1/2 -translate-x-1/2 top-2 bottom-2 w-px bg-terra origin-top" style=${{scaleY:sy}}/>
+  ${items.map(([date,t,d],i)=>html`<li key=${t} className=${"relative pl-12 md:pl-0 md:w-1/2 "+(i%2?"md:ml-auto md:pl-14":"md:pr-14 md:text-right")}>
+   <${motion.span} initial=${{scale:0}} whileInView=${{scale:1}} viewport=${{once:true,margin:"0px 0px -30% 0px"}} transition=${{duration:.5}} className=${"absolute top-2 left-4 -translate-x-1/2 w-3.5 h-3.5 rounded-full bg-terra ring-4 ring-cream "+(i%2?"md:left-0":"md:left-auto md:right-0 md:translate-x-1/2")}/>
+   <${R} x=${i%2?24:-24} y=${12}><p className="text-xs tracking-[.25em] uppercase text-terra">${date}</p><h3 className="font-serif text-3xl mt-2">${t}</h3><p className="mt-2 text-brown leading-relaxed">${d}</p><//></li>`)}</ol>`;
+}
+
+/* ===== NAV ===== */
+function Nav({route}){
+ const [open,setOpen]=useState(false);const [sc,setSc]=useState(false);
+ const {scrollYProgress}=useScroll();const sx=useSpring(scrollYProgress,{stiffness:120,damping:30});
+ useEffect(()=>{const f=()=>setSc(window.scrollY>20);f();window.addEventListener("scroll",f,{passive:true});return()=>window.removeEventListener("scroll",f)},[]);
+ useEffect(()=>setOpen(false),[route]);
+ return html`<header className="sticky top-0 z-40 px-3 sm:px-8" style=${{paddingTop:"calc(env(safe-area-inset-top,0px) + .75rem)"}}>
+  <nav className=${"mx-auto max-w-6xl rounded-full border border-sand backdrop-blur-md transition-all duration-500 px-5 py-3 flex items-center justify-between "+(sc?"bg-ivory/85 shadow-soft":"bg-ivory/50")}>
+   <a href="#/" className="font-serif text-2xl tracking-wide">${D.name}</a>
+   <ul className="hidden md:flex gap-1 text-sm">${NAV.map(([p,l])=>html`<li key=${p} className="relative"><a href=${"#"+p} className=${"relative block px-4 py-2 transition-colors "+(route===p?"text-ink":"text-brown hover:text-ink")}>${route===p&&html`<${motion.span} layoutId="pill" className="absolute inset-0 rounded-full bg-terra/15" transition=${{type:"spring",stiffness:380,damping:34}}/>`}<span className="relative">${l}</span></a></li>`)}</ul>
+   <button className="md:hidden relative w-9 h-9" aria-label="Toggle menu" onClick=${()=>setOpen(!open)}><span className=${"absolute left-2 right-2 h-px bg-ink transition-all duration-300 "+(open?"top-4 rotate-45":"top-3")}></span><span className=${"absolute left-2 right-2 h-px bg-ink transition-all duration-300 "+(open?"top-4 -rotate-45":"top-5")}></span></button>
+   <${motion.div} className="absolute left-0 right-0 bottom-0 h-px origin-left bg-terra/70" style=${{scaleX:sx}}/>
+  </nav>
+  <${AnimatePresence}>${open&&html`<${motion.ul} key="m" initial=${{opacity:0,y:-8}} animate=${{opacity:1,y:0}} exit=${{opacity:0,y:-8}} className="md:hidden mx-auto max-w-6xl mt-2 rounded-3xl bg-ivory border border-sand shadow-soft p-3">${NAV.map(([p,l])=>html`<li key=${p}><a href=${"#"+p} className=${"flex justify-between px-5 py-4 rounded-2xl font-serif text-2xl "+(route===p?"bg-terra/15 text-terra":"")}>${l}<span className="text-terra">→</span></a></li>`)}<//>`}<//>
+ </header>`;
+}
+
+function Footer(){
+ const [cp,setCp]=useState(false);
+ const copy=async e=>{e.preventDefault();try{await navigator.clipboard.writeText(D.email);}catch(_){window.prompt("Email address",D.email);return}setCp(true);setTimeout(()=>setCp(false),1800)};
+ return html`<footer className="relative bg-brown/95 text-cream rounded-t-[2rem] md:rounded-t-[3.5rem] -mt-8 md:-mt-12 pt-20 pb-10"><div className="mx-auto max-w-6xl px-6">
+  <${R}><p className="font-serif text-5xl md:text-7xl leading-[1.02] max-w-3xl">Let’s build something <em className="text-sand">thoughtful</em> together.</p><//>
+  <div className="mt-10 flex flex-wrap gap-3"><${Btn} href=${"mailto:"+D.email} solid>Email ${D.first}<//><a href="#" onClick=${copy} className="rounded-full border border-cream/40 px-7 py-3.5 text-sm hover:bg-cream/10 transition">${cp?"Copied ✓":"Copy email address"}</a></div><div className="flex flex-wrap gap-6 mt-8 text-sm"><a className="ul" href="https://www.linkedin.com/in/amy-ai-319a14423/">LinkedIn ↗</a><a className="ul" href="https://github.com/AmyAi1">GitHub ↗</a><a className="ul" href="https://www.instagram.com/amyy.ai_/">Instagram ↗</a></div>
+  <div className="mt-20 pt-6 border-t border-cream/20 flex flex-wrap justify-between gap-4 text-xs tracking-widest uppercase text-cream/70"><span>© 2026 ${D.name} · Ithaca, New York</span><span className="flex flex-wrap gap-6">${NAV.map(([p,l])=>html`<a key=${p} href=${"#"+p} className="hover:text-cream">${l}</a>`)}</span></div></div></footer>`;
+}
+
+/* ===== PAGES ===== */
+function Home(){
+ const ref=useRef(null);const {scrollYProgress}=useScroll({target:ref,offset:["start start","end start"]});
+ const y1=useTransform(scrollYProgress,[0,1],[0,90]);const y2=useTransform(scrollYProgress,[0,1],[0,-50]);
+ const words=["Hello,","I’m"];
+ const feats=[["/projects","Projects","Web apps and independent research.","dashboard","b","md:col-span-7 aspect-[2048/1108]"],["/experience","Experience","From coaching in Toronto to organizing events at Cornell.","lead","d","md:col-span-5 aspect-[4/5] md:mt-10"],["/hobbies","Hobbies","Travel, art, and the pages of my journal.","hobbies","c","md:col-span-5 aspect-[4/5]"],["/fencing","Fencing","Cornell and Team Canada.","fence","a","md:col-span-7 aspect-[4/3] md:mt-10"]];
+ return html`<div>
+ <section ref=${ref} className="mx-auto max-w-6xl px-6 pt-10 md:pt-16 pb-28 md:pb-40 grid md:grid-cols-12 gap-12 items-center">
+  <div className="md:col-span-7 order-2 md:order-1">
+   <${R}><${Eyebrow}>${D.tag}<//><//>
+   <h1 className="mt-6 font-serif font-medium text-[4.2rem] sm:text-8xl lg:text-[9rem] leading-[.88] tracking-tight">${words.map((w,i)=>html`<span key=${w} className="inline-block overflow-hidden align-bottom pr-4"><${motion.span} className="inline-block" initial=${{y:"105%"}} animate=${{y:0}} transition=${{duration:1,delay:.15+i*.12,ease:EASE}}>${w}<//></span>`)}<br/><span className="inline-block overflow-hidden"><${motion.em} className="inline-block text-terra pr-2" initial=${{y:"105%"}} animate=${{y:0}} transition=${{duration:1.1,delay:.4,ease:EASE}}>${D.first}.<//></span></h1>
+   <${R} d=${.5}><p className="mt-8 max-w-lg text-lg leading-relaxed text-brown">${D.intro}</p><//>
+   <${R} d=${.65}><div className="mt-10 flex flex-wrap gap-3"><${Btn} to="/projects" solid>View my work<//><${Btn} to="/fencing">Fencing story<//></div><//>
+  </div>
+  <div className="md:col-span-5 order-1 md:order-2 relative pb-10 pr-6 md:pr-0">
+   <${motion.div} style=${{y:y1}} initial=${{opacity:0,scale:.96}} animate=${{opacity:1,scale:1}} transition=${{duration:1.2,ease:EASE}}><${Ph} src=${D.img.portrait} position="43.5% 50%" tone="a" par=${false} label="Amy Ai in front of a stone archway" className="w-full aspect-[4/5] rounded-t-[999px] rounded-b-[2rem] shadow-soft"/><//>
+   <${motion.div} style=${{y:y2}} className="absolute -right-0 md:-right-8 bottom-0 w-2/5"><${Ph} src=${D.img.portrait2} position="27% 50%" tone="d" par=${false} label="Amy fencing for Team Canada" className="aspect-square rounded-3xl shadow-soft border-4 border-cream"/><//>
+   <${motion.div} initial=${{opacity:0,x:-16}} animate=${{opacity:1,x:0}} transition=${{delay:1,duration:.8}} className="absolute left-0 md:-left-10 bottom-16 rounded-2xl bg-ivory/95 backdrop-blur border border-sand shadow-soft px-5 py-4"><p className="font-serif text-2xl leading-none">Cornell</p><p className="text-[10px] tracking-[.2em] uppercase text-brown mt-2">Computer Science</p></div>
+  </div>
+ </section>
+ <${Band} tone="ivory"><div className="grid md:grid-cols-12 gap-14 items-center">
+  <div className="md:col-span-5 relative"><${R}><${Ph} src=${D.img.about} tone="b" position="50% 33%" label="Amy in her graduation cap and gown holding her diploma" className="aspect-[4/5] rounded-3xl shadow-soft"/><//><${R} d=${.2} className="hidden md:block absolute -bottom-8 -right-8 w-40"><${Ph} src=${travel(6)} tone="c" par=${false} label="Sunset in Italy" className="aspect-square rounded-2xl shadow-soft border-4 border-ivory"/><//></div>
+  <div className="md:col-span-7"><${R}><${Eyebrow}>About me<//><${H} className="mt-4">Beyond the <em className="text-terra">strip</em>.<//><//>
+   <${R} d=${.15} className="mt-8 space-y-5 text-lg leading-relaxed text-brown max-w-xl"><p>I love combining technology, creativity, and problem-solving to improve how people interact with the world around them.</p><p>When I’m not coding or training, you’ll probably find me journaling, reading a new book, or taking way too many pictures wherever I go.</p><//>
+   <${R} d=${.25} className="mt-10 grid grid-cols-3 gap-4 max-w-md">${[["D1","Varsity"],[LEAD.length,"Roles"],[PROJ.length,"Projects"]].map(([a,b])=>html`<div key=${b} className="border-t border-brown/30 pt-3"><p className="font-serif text-4xl text-terra">${a}</p><p className="text-[10px] tracking-[.2em] uppercase text-brown mt-1">${b}</p></div>`)}<//></div>
+ </div><//>
+ <${Band} tone="sand"><${R}><div className="flex items-end justify-between mb-12"><${H}>Explore<//><span className="hidden md:block text-sm text-brown">Select a chapter</span></div><//>
+  <div className="grid md:grid-cols-12 gap-x-8 gap-y-8 md:gap-y-6">${feats.map(([to,t,d,k,tone,cls])=>html`<${R} key=${to} className=${(k==="hobbies"?"relative -top-3 md:-top-32 lg:-top-48 ":"")+cls.split(" ").filter(c=>c.startsWith("md:col")||c.startsWith("md:mt")).join(" ")}><a href=${"#"+to} className="group block"><${Ph} src=${D.img[k]} tone=${tone} label=${k==="dashboard"?"Meridian dashboard overview":t} par=${k!=="dashboard"} zoom=${k!=="dashboard"} className=${"w-full rounded-3xl shadow-soft "+cls.split(" ").filter(c=>c.startsWith("aspect")).join(" ")}/><div className="mt-5 flex justify-between gap-4"><div><h3 className="font-serif text-3xl ul">${t}</h3><p className="mt-1 text-brown max-w-sm">${d}</p></div><span className="text-terra text-2xl transition-transform duration-300 group-hover:translate-x-2">→</span></div></a><//>`)}</div><//>
+ </div>`;
+}
+
+function Hobbies(){
+ return html`<div><${Head} eyebrow="Hobbies" title=${html`Away from the <em className="text-terra">screen</em>.`} lead="Outside of coding and fencing, I love travelling, making art, and keeping a journal."/>
+ <${Band} tone="ivory"><div className="grid md:grid-cols-12 gap-12 items-start"><div className="md:col-span-5 md:sticky md:top-28"><${Ph} src=${travel(7)} label=${TRAVEL[6][0]} className="aspect-[4/5] rounded-3xl shadow-soft"/></div><div className="md:col-span-7"><${Timeline} items=${HOBBIES}/></div></div><//>
+ <${Gallery} photos=${TRAVEL} title="Through my lens." eyebrow="Travel photos"/></div>`;
+}
+function Experience(){
+
+ return html`<div><${Head} eyebrow="Experience" title=${html`Teaching, coaching, and <em className="text-terra">mentoring</em>.`} lead="I’ve helped students prepare for national competitions, coached fencers in Toronto, and organized career events at Cornell."/>
+ <${Band} tone="ivory"><div className="grid md:grid-cols-12 gap-12"><div className="md:col-span-8 md:col-start-3"><${Timeline} items=${LEAD}/></div></div><//>
+ </div>`;
+}
+
+function Case({i,close,go}){
+ const p=PROJ[i];
+ useEffect(()=>{const k=e=>{if(e.key==="Escape")close();if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1)};document.body.style.overflow="hidden";window.addEventListener("keydown",k);return()=>{document.body.style.overflow="";window.removeEventListener("keydown",k)}},[i]);
+ return html`<${motion.div} className="fixed inset-0 z-50 flex items-end md:items-center justify-center p-0 md:p-8" initial=${{opacity:0}} animate=${{opacity:1}} exit=${{opacity:0}}>
+  <div className="absolute inset-0 bg-ink/50 backdrop-blur-sm" onClick=${close}></div>
+  <${motion.article} key=${i} role="dialog" aria-label=${p.n} initial=${{y:60,opacity:0}} animate=${{y:0,opacity:1}} exit=${{y:40,opacity:0}} transition=${{duration:.6,ease:EASE}} className="relative w-full max-w-4xl max-h-[92vh] overflow-y-auto rounded-t-[2rem] md:rounded-[2rem] bg-cream shadow-soft">
+    ${p.video?html`<video controls playsInline preload="metadata" poster=${p.img} src="assets/videos/meridian.mp4" aria-label="Meridian walkthrough" className="w-full max-h-[45vh] bg-black"/>`:html`<${Ph} src=${p.img} label=${p.n} par=${false} className="aspect-[16/8]"/>`}
+   <button onClick=${close} aria-label="Close" className="absolute top-4 right-4 w-10 h-10 rounded-full bg-ivory/90 hover:bg-ivory shadow-soft text-lg">✕</button>
+   <div className="p-7 md:p-12"><div className="flex flex-wrap items-center gap-3 text-xs tracking-[.25em] uppercase text-terra"><span>${p.c}</span></div>
+    <h3 className="font-serif text-5xl md:text-6xl mt-3">${p.n}</h3><p className="mt-3 text-lg text-brown max-w-2xl">${p.b}</p>
+    ${p.detail&&html`<div className="mt-8 border-t border-brown/30 pt-4"><h4 className="font-serif text-2xl text-terra">${p.more}</h4><p className="mt-2 text-brown leading-relaxed">${p.detail}</p></div>`}
+
+    <div className="mt-10 flex justify-between"><button onClick=${()=>go(-1)} className="text-sm text-brown hover:text-terra">← Previous</button><button onClick=${()=>go(1)} className="text-sm text-brown hover:text-terra">Next project →</button></div></div><//><//>`;
+}
+function Projects(){
+ const [o,setO]=useState(null);const go=useCallback(d=>setO(v=>(v+d+PROJ.length)%PROJ.length),[]);
+ const row=useRef(null);
+ const [edges,setEdges]=useState([true,false]);
+ useEffect(()=>{
+  const el=row.current;
+  function update(){setEdges([el.scrollLeft<2,el.scrollLeft+el.clientWidth>=el.scrollWidth-2])}
+  const observer=new ResizeObserver(update);
+  observer.observe(el);
+  el.addEventListener("scroll",update,{passive:true});
+  return ()=>{observer.disconnect();el.removeEventListener("scroll",update)}
+ },[]);
+ function move(d){
+  const el=row.current;
+  const step=el.children[1].offsetLeft-el.children[0].offsetLeft;
+  el.scrollBy({left:d*step,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});
+ }
+ return html`<div><${Head} eyebrow="Projects & Research" title=${html`Where ideas take <em className="text-terra">shape.</em>`} lead="Select a project to explore the details."/>
+ <${Band} tone="ivory" className="projects-band">
+  <div className="flex justify-end gap-3 mb-5">
+   ${[-1,1].map((d,i)=>html`<button key=${d} aria-label=${i?"Scroll projects right":"Scroll projects left"} aria-controls="project-row" disabled=${edges[i]} onClick=${()=>move(d)} className="rounded-full w-11 h-11 border border-brown/40 text-xl text-terra transition enabled:hover:bg-terra enabled:hover:text-white disabled:opacity-30">${i?"→":"←"}</button>`)}
+  </div>
+  <div id="project-row" ref=${row} role="region" aria-label="Projects" tabIndex="0" className="flex gap-5 md:gap-8 overflow-x-auto snap-x snap-mandatory pb-8">
+   ${PROJ.map((p,i)=>html`<${R} key=${p.n} className="shrink-0 w-[87%] sm:w-[60%] lg:w-[43%] snap-start">
+    <button onClick=${()=>setO(i)} className="group block w-full text-left focus-visible:outline-offset-[-3px]">
+     <${Ph} src=${p.img} label=${p.n} par=${false} className="w-full aspect-[16/10] rounded-3xl shadow-soft"/>
+     <div className="mt-6 flex items-center justify-between gap-2">
+      <div><p className="text-[10px] tracking-[.2em] uppercase text-terra">${p.c}</p>
+      <h3 className="font-serif text-3xl sm:text-4xl mt-1 ul">${p.n}</h3></div>
+      <span className="shrink-0 rounded-full border border-brown/40 px-4 py-2 text-xs tracking-wider group-hover:bg-terra group-hover:text-white group-hover:border-terra transition">View</span>
+     </div>
+     <p className="mt-3 leading-relaxed text-brown">${p.b}</p>
+    </button>
+   <//>`)}
+  </div>
+ <//>
+ <${AnimatePresence}>${o!==null&&html`<${Case} key="c" i=${o} close=${()=>setO(null)} go=${go}/>`}<//></div>`;
+}
+
+function Fencing(){
+ const [s,setS]=useState(0);const S=SEASONS[s];
+
+ return html`<div><${Head} eyebrow="Fencing" title=${html`Precision under <em className="text-terra">pressure</em>.`} lead="I fence for Cornell at the NCAA Division I level and have represented Canada at the World Championships."/>
+ <div className="mx-auto max-w-6xl px-6 -mb-20 relative z-10"><${R}><${Ph} src=${D.img.fence} tone="a" label="On the strip" className="aspect-[4/5] sm:aspect-[21/10] rounded-[2rem] shadow-soft"/><//></div>
+ <${Band} tone="ivory" className="pt-32 md:pt-44"><${R}><${Eyebrow}>Achievements<//><${H} className="mt-3 mb-12">Competition results.<//><//>
+  <div className="grid md:grid-cols-12 gap-10"><div className="md:col-span-4 flex md:flex-col gap-3 overflow-x-auto pb-2">${SEASONS.map((x,i)=>html`<button key=${x.y} onClick=${()=>setS(i)} className=${"relative max-w-[80%] md:max-w-full shrink-0 text-left rounded-2xl px-6 py-4 border transition "+(s===i?"border-transparent":"border-sand hover:border-brown/40")}>${s===i&&html`<${motion.span} layoutId="season" className="absolute inset-0 rounded-2xl bg-terra shadow-soft" transition=${{type:"spring",stiffness:380,damping:34}}/>`}<span className=${"relative block font-serif text-2xl "+(s===i?"text-white":"")}>${x.y}</span><span className=${"relative block text-xs tracking-widest uppercase "+(s===i?"text-white/80":"text-brown")}>${x.t}</span></button>`)}</div>
+   <div className="md:col-span-8"><${AnimatePresence} mode="wait"><${motion.div} key=${s} initial=${{opacity:0,y:16}} animate=${{opacity:1,y:0}} exit=${{opacity:0}} transition=${{duration:.45}} className="grid sm:grid-cols-2 gap-6"><${Ph} src=${S.img} par=${false} label=${S.t} className="aspect-[4/5] rounded-3xl shadow-soft"/><ul className="space-y-6 self-center">${S.hl.map(([a,b])=>html`<li key=${a} className="border-t border-brown/30 pt-4"><p className="font-serif text-2xl">${a}</p><p className="text-brown mt-1">${b}</p></li>`)}</ul><//><//></div></div><//>
+ <${Drill}/><${Gallery} photos=${GAL} title="In the moment." eyebrow="Competition highlights"/></div>`;
+}
+function Drill(){
+ const timer=useRef(),start=useRef(),[phase,set]=useState("Start drill"),[msg,say]=useState("Tap as soon as you see “Fence!”");
+ useEffect(()=>()=>clearTimeout(timer.current),[]);
+ function play(){
+  if(phase==="Wait…"){clearTimeout(timer.current);say("Too soon! Wait for the signal.");set("Try again")}
+  else if(phase==="Fence!"){say("Reaction time · "+Math.round(performance.now()-start.current)+" ms");set("Try again")}
+  else{set("Wait…");say("En garde…");timer.current=setTimeout(()=>{start.current=performance.now();set("Fence!");say("Go!")},1200+Math.random()*3000)}
+ }
+ return html`<${Band}><${R} className="flex flex-wrap items-center justify-between gap-6"><div><${H}>Test your reflexes<//><p role="status" className="mt-4 text-brown">${msg}</p></div><button onClick=${play} className=${"rounded-full px-8 py-5 w-44 text-white "+(phase==="Fence!"?"bg-terra":"bg-[#654536]")}>${phase}</button><//><//>`;
+}
+function Gallery({photos:GAL,title,eyebrow}){
+ const [lb,setLb]=useState(null);
+ useEffect(()=>{if(lb===null)return;const k=e=>{if(e.key==="Escape")setLb(null);if(e.key==="ArrowRight")setLb(v=>(v+1)%GAL.length);if(e.key==="ArrowLeft")setLb(v=>(v+GAL.length-1)%GAL.length)};window.addEventListener("keydown",k);return()=>window.removeEventListener("keydown",k)},[lb]);
+ return html`<div><${Band} tone="sand"><${R}><${Eyebrow}>${eyebrow}<//><${H} className="mt-3 mb-12">${title}<//><//>
+  <div className="grid grid-cols-2 md:grid-cols-6 gap-4 md:gap-6">${GAL.map(([l,t,k],i)=>html`<${R} key=${l} d=${i*.05} className=${(i<4?"md:col-span-3":"md:col-span-"+(GAL.length===6?3:2))+(i%2?" md:mt-10":"")+(i===6?" col-span-2":"")}><button aria-label=${l} className="block w-full" onClick=${()=>setLb(i)}><${Ph} src=${k} tone=${t} label=${l} par=${false} className="w-full rounded-3xl shadow-soft cursor-zoom-in aspect-[4/3]"/></button><//>`)}</div><//>
+ <${AnimatePresence}>${lb!==null&&html`<${motion.div} key="lb" className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-ink/80 backdrop-blur" initial=${{opacity:0}} animate=${{opacity:1}} exit=${{opacity:0}} onClick=${()=>setLb(null)}><${motion.div} key=${lb} initial=${{scale:.95,opacity:0}} animate=${{scale:1,opacity:1}} transition=${{duration:.4,ease:EASE}} className="w-full max-w-3xl" onClick=${e=>e.stopPropagation()}><img src=${GAL[lb][2]} alt=${GAL[lb][0]} className="w-full h-[65vh] object-contain"/><div className="mt-4 flex gap-4 justify-between text-cream"><button onClick=${()=>setLb((lb+GAL.length-1)%GAL.length)}>← Prev</button><span className="font-serif text-lg text-center">${GAL[lb][0]}</span><button onClick=${()=>setLb((lb+1)%GAL.length)}>Next →</button></div><button onClick=${()=>setLb(null)} className="mt-6 mx-auto block text-xs tracking-widest uppercase text-cream/70">Close</button><//><//>`}<//></div>`;
+}
+
+const ROUTES={"/":Home,"/hobbies":Hobbies,"/experience":Experience,"/projects":Projects,"/fencing":Fencing};
+function App(){
+ const get=()=>{const h=location.hash.replace("#","")||"/";return ROUTES[h]?h:"/"};
+ const [route,setRoute]=useState(get());
+ useEffect(()=>{const f=()=>setRoute(get());window.addEventListener("hashchange",f);return()=>window.removeEventListener("hashchange",f)},[]);
+ const Page=ROUTES[route];
+ return html`<${MotionConfig} reducedMotion="user"><div className="min-h-screen"><${Nav} route=${route}/>
+  <${AnimatePresence} mode="wait" onExitComplete=${()=>window.scrollTo({top:0,behavior:"instant"})}><${motion.main} key=${route} initial=${{opacity:0,y:18}} animate=${{opacity:1,y:0}} exit=${{opacity:0,y:-10}} transition=${{duration:.5,ease:EASE}}><${Page}/><//><//>
+  <${Footer}/></div><//>`;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(html`<${App}/>`);
+</script>
+</body>
 </html>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1108" viewBox="0 0 2048 1108" font-family="Inter,Arial,sans-serif">
+<defs>
+<linearGradient id="gold" x2=".4" y2="1"><stop stop-color="#e7c789"/><stop offset="1" stop-color="#bf9445"/></linearGradient>
+<linearGradient id="balance" x2=".65" y2=".25"><stop stop-color="#302c26"/><stop offset="1" stop-color="#15181d"/></linearGradient>
+<filter id="glow" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="2048" height="1108" fill="#0b0e11"/>
+<path d="M329 80H2048" stroke="#20232b" stroke-width="2"/>
+<path d="M0 0H328V1108H0" fill="#0f1217" stroke="#20232a" stroke-width="2"/>
+
+<rect x="23" y="52" width="44" height="44" rx="12" fill="#dcb15e" stroke="none" stroke-width="1.5" opacity=".24" filter="url(#glow)"/>
+<rect x="23" y="46" width="44" height="44" rx="12" fill="url(#gold)" stroke="none" stroke-width="1.5" />
+<rect x="1779" y="14" width="217" height="48" rx="24" fill="#dcb15e" stroke="none" stroke-width="1.5" opacity=".24" filter="url(#glow)"/>
+<rect x="1779" y="8" width="217" height="48" rx="24" fill="url(#gold)" stroke="none" stroke-width="1.5" />
+<text x="34" y="76" fill="#171005" font-size="23"  font-family="Georgia,serif" font-weight="bold">M</text>
+<text x="80" y="53" fill="#f5f2ec" font-size="28" font-family="Georgia,Times New Roman,serif" font-style="italic" >Meridian</text>
+<text x="81" y="84" fill="#737681" font-size="14"  letter-spacing="1.7">CLARITY FOR YOUR</text>
+<text x="81" y="106" fill="#737681" font-size="14"  letter-spacing="1.7">MONEY</text>
+<rect x="9" y="151" width="300" height="48" rx="10" fill="#29241d" stroke="none" stroke-width="1.5" />
+<path transform="translate(26 165.0)" d="M1 1h7v7H1zM12 1h7v7h-7zM1 12h7v7H1zM12 12h7v7h-7z" stroke="#dcb15e" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="182.0" fill="#dcb15e" font-size="19"  >Dashboard</text>
+<path transform="translate(26 215.5)" d="M2 5h16l-4-4M18 15H2l4 4" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="232.5" fill="#a0a3ad" font-size="19"  >Transactions</text>
+<path transform="translate(26 266.0)" d="M10 0v20M16 3H8a3.5 3.5 0 0 0 0 7h4a3.5 3.5 0 0 1 0 7H4" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="283.0" fill="#a0a3ad" font-size="19"  >Budgets</text>
+<path transform="translate(26 316.5)" d="M10 1a9 9 0 1 0 .01 0M10 5a5 5 0 1 0 .01 0M10 9a1 1 0 1 0 .01 0" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="333.5" fill="#a0a3ad" font-size="19"  >Goals</text>
+<path transform="translate(26 367.0)" d="M18 8a8 8 0 1 0 0 5M18 2v6h-6" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="384.0" fill="#a0a3ad" font-size="19"  >Recurring</text>
+<path transform="translate(26 417.5)" d="M3 0h9l5 5v15H3zM12 0v6h5M6 10h7M6 14h7" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="434.5" fill="#a0a3ad" font-size="19"  >Reports</text>
+<path transform="translate(26 939)" d="M10 0v13m-4-4 4 4 4-4M1 13v5h18v-5" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="956" fill="#a0a3ad" font-size="19"  >Export CSV</text>
+<path transform="translate(26 990)" d="M1 4h18M7 4V1h6v3M3 4l2 15h10l2-15M8 8v7M12 8v7" stroke="#a0a3ad" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="62" y="1007" fill="#a0a3ad" font-size="19"  >Clear all data</text>
+<path transform="translate(19 908)" d="M0 0H290" stroke="#21242a" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="23" y="1053" fill="#656977" font-size="15"  >Stored locally in your browser.</text>
+<text x="23" y="1075" fill="#656977" font-size="15"  >Nothing leaves this device.</text>
+<rect x="373" y="8" width="572" height="49" rx="25" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<path transform="translate(393 23)" d="M7 1a6 6 0 1 0 .01 0M12 12l5 5" stroke="#686c79" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="421" y="39" fill="#696c77" font-size="19"  >Search transactions, categories…</text>
+<text x="1801" y="39" fill="#1a1104" font-size="19"  font-weight="600">＋ Add transaction</text>
+<text x="382" y="136" fill="#dcb15e" font-size="15"  letter-spacing="2.2">THURSDAY, DECEMBER 31</text>
+<text x="382" y="206" fill="#f5f2ec" font-size="47" font-family="Georgia,Times New Roman,serif" font-style="italic" >Good afternoon</text>
+<text x="382" y="258" fill="#a0a3ad" font-size="19"  >Here&#x27;s where things stand across your accounts.</text>
+<rect x="382" y="310" width="1604" height="372" rx="32" fill="url(#balance)" stroke="#242830" stroke-width="1.5" />
+<text x="433" y="381" fill="#a0a3ad" font-size="19" font-family="Georgia,Times New Roman,serif" font-style="italic" >Total balance</text>
+<text x="433" y="470" fill="#f5f2ec" font-size="82"  font-family="Georgia,serif">$0.00</text>
+<rect x="433" y="502" width="52" height="32" rx="16" fill="#23312b" stroke="none" stroke-width="1.5" />
+<text x="443" y="524" fill="#65c88d" font-size="16"  >+$0</text>
+<text x="493" y="524" fill="#676b78" font-size="16"  >vs. last 30 days</text>
+<text x="1570" y="380" fill="#777985" font-size="18" font-family="Georgia,Times New Roman,serif" font-style="italic" >Income (30d)</text>
+<text x="1570" y="420" fill="#65c88d" font-size="23"  font-family="monospace">$0</text>
+<text x="1720" y="380" fill="#777985" font-size="18" font-family="Georgia,Times New Roman,serif" font-style="italic" >Expenses (30d)</text>
+<text x="1720" y="420" fill="#ed7061" font-size="23"  font-family="monospace">$0</text>
+<text x="1851" y="380" fill="#777985" font-size="18" font-family="Georgia,Times New Roman,serif" font-style="italic" >Savings rate</text>
+<text x="1851" y="420" fill="#65c88d" font-size="23"  font-family="monospace">0%</text>
+<path transform="translate(433 659)" d="M0 0H1377L1455 0 1503 -88" stroke="#dcb15e" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1936" cy="571" r="5" fill="#111" stroke="#e3be7a" stroke-width="2"/>
+<rect x="382" y="704" width="383" height="239" rx="23" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<rect x="410" y="732" width="44" height="44" rx="13" fill="#dcb15e" stroke="none" stroke-width="1.5" opacity=".12"/>
+<path transform="translate(422 744)" d="M18 6H3a2 2 0 0 1 0-4h13v4M1 4v13q0 2 2 2h15V6M18 11h-5v4h5" stroke="#dcb15e" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="410" y="816" fill="#a0a3ad" font-size="16"  >Net worth</text>
+<text x="410" y="870" fill="#f5f2ec" font-size="30"  font-family="monospace">$0</text>
+<text x="410" y="908" fill="#656977" font-size="16"  >Positive balance</text>
+<rect x="789" y="704" width="383" height="239" rx="23" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<rect x="817" y="732" width="44" height="44" rx="13" fill="#86b6ee" stroke="none" stroke-width="1.5" opacity=".12"/>
+<path transform="translate(829 744)" d="M10 1a9 9 0 1 0 .01 0M10 5a5 5 0 1 0 .01 0M10 9a1 1 0 1 0 .01 0" stroke="#86b6ee" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="817" y="816" fill="#a0a3ad" font-size="16"  >Saved toward goals</text>
+<text x="817" y="870" fill="#f5f2ec" font-size="30"  font-family="monospace">$0</text>
+<text x="817" y="908" fill="#656977" font-size="16"  >Across active goals</text>
+<rect x="1196" y="704" width="383" height="239" rx="23" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<rect x="1224" y="732" width="44" height="44" rx="13" fill="#65c88d" stroke="none" stroke-width="1.5" opacity=".12"/>
+<path transform="translate(1236 744)" d="M2 1v17h17M6 13l4-5 4 3 4-7" stroke="#65c88d" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1224" y="816" fill="#a0a3ad" font-size="16"  >Monthly budgets</text>
+<text x="1224" y="870" fill="#f5f2ec" font-size="30"  font-family="monospace">0 set</text>
+<text x="1224" y="908" fill="#656977" font-size="16"  >None active</text>
+<rect x="1603" y="704" width="383" height="239" rx="23" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<rect x="1631" y="732" width="44" height="44" rx="13" fill="#dcb15e" stroke="none" stroke-width="1.5" opacity=".12"/>
+<path transform="translate(1643 744)" d="M18 8a8 8 0 1 0 0 5M18 2v6h-6" stroke="#dcb15e" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1631" y="816" fill="#a0a3ad" font-size="16"  >Recurring items</text>
+<text x="1631" y="870" fill="#f5f2ec" font-size="30"  font-family="monospace">0</text>
+<text x="1631" y="908" fill="#656977" font-size="16"  >Active subscriptions</text>
+<rect x="382" y="966" width="947" height="441" rx="32" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<text x="420" y="1029" fill="#f5f2ec" font-size="24" font-family="Georgia,Times New Roman,serif" font-style="italic" >Cash flow</text>
+<rect x="1351" y="966" width="635" height="441" rx="32" fill="#15181d" stroke="#242830" stroke-width="1.5" />
+<text x="1389" y="1029" fill="#f5f2ec" font-size="24" font-family="Georgia,Times New Roman,serif" font-style="italic" >Spending by category</text>
+<rect x="1080" y="1015" width="10" height="10" rx="3" fill="#65c88d" stroke="none" stroke-width="1.5" />
+<text x="1097" y="1026" fill="#a0a3ad" font-size="15"  >Income</text>
+<rect x="1197" y="1015" width="10" height="10" rx="3" fill="#ed7061" stroke="none" stroke-width="1.5" />
+<text x="1214" y="1026" fill="#a0a3ad" font-size="15"  >Expenses</text>
+<text x="1860" y="1025" fill="#666977" font-size="15"  >This month</text>
+<rect x="421" y="1068" width="276" height="42" rx="21" fill="#101318" stroke="#242830" stroke-width="1.5" />
+<rect x="593" y="1068" width="104" height="42" rx="21" fill="#28241b" stroke="#dcb15e" stroke-width="1.5" />
+<text x="437" y="1094" fill="#a0a3ad" font-size="16"  >Daily</text>
+<text x="510" y="1094" fill="#a0a3ad" font-size="16"  >Weekly</text>
+<text x="612" y="1094" fill="#dcb15e" font-size="16"  >Monthly</text>
+<circle cx="1500" cy="1205" r="109" fill="none" stroke="#20242c" stroke-width="38"/></svg>
